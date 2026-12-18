@@ -1,0 +1,22 @@
+TEST set: 236 slices from 26 patients
+
+Mean / median Dice by tumour type:
+           dice_auto        dice_seeded        dice_unet       
+                mean median        mean median      mean median
+type                                                           
+glioma         0.159  0.000       0.323  0.303     0.605  0.729
+meningioma     0.394  0.005       0.687  0.765     0.839  0.929
+pituitary      0.065  0.000       0.499  0.622     0.850  0.896
+
+Overall:
+        dice_auto  dice_seeded  dice_unet
+mean        0.232        0.555      0.802
+median      0.000        0.672      0.899
+
+Mean of per-patient Dice:
+dice_auto      0.187
+dice_seeded    0.587
+dice_unet      0.820
+dtype: float64
+
+U-Net slices with Dice < 0.1 (essentially missed): 11 (5%)
